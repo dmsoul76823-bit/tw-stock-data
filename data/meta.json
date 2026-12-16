@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T03:39:41+00:00",
-  "latest_trading_date": "2026-12-15",
+  "updated_at": "2026-12-16T10:18:38+00:00",
+  "latest_trading_date": "2026-12-16",
   "tickers": 126,
   "tickers_with_prices": 126,
-  "price_files_updated": 0,
+  "price_files_updated": 125,
   "failures": []
 }
